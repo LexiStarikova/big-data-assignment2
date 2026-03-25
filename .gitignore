@@ -1,0 +1,17 @@
+# python virtual environment
+app/.venv/
+app/.venv.tar.gz
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# spark/hadoop temp
+*.log
+spark-warehouse/
+
+# editor
+.idea/
+.vscode/
+*.swp
